@@ -1,96 +1,89 @@
-## Hi there 👋, I'm **Tharushi Perera**
-🎓 **Undergraduate | BSc (Hons) Software Engineering**  
-🏫 **NSBM Green University**  
-💡 Passionate about **Software Development & Engineering**
+👋 Hey there! I'm Tharushi Perera
 
----
+🎓 Software Engineering Graduate | Full-Stack Developer | Tech Enthusiast
 
-## 💫 About Me
-- 👩‍🎓 Undergraduate student at **NSBM Green University**
-- 📘 Following **BSc (Hons) in Software Engineering**
-- 🚀 Interested in **Full-Stack Development, Mobile Apps & Cloud Technologies**
-- 🌱 Always learning and improving my technical skills
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=9D7BFF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Software+Engineering+Graduate;Passionate+about+Building+Innovative+Solutions;Turning+Ideas+into+Reality;Always+Learning%2C+Always+Growing" alt="Typing SVG" />
+</p>
 
----
+💫 About Me
 
-## 🌐 Connect With Me
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/Tharushi%20Perera)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]((https://www.linkedin.com/in/tharushi-perera-231a74364/))
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tharushi.perera2003@icloud.com)
+I'm a passionate Software Engineering Graduate from NSBM Green University, interested in designing, developing, and building innovative software solutions.
 
----
+🎓 BSc (Hons) in Software Engineering – NSBM Green University.
 
-## 💻 Tech Stack
+💻 Passionate about Full-Stack Web Development and Mobile Application Development.
 
-### 👩‍💻 Programming Languages
-![C](https://img.shields.io/badge/C-00599C?style=plastic&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=plastic&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=plastic&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=plastic&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=plastic&logo=javascript&logoColor=F7DF1E)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=plastic&logo=php&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=plastic&logo=dart&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=plastic&logo=kotlin&logoColor=white)
+☁️ Interested in Cloud Technologies, DevOps and Modern Software Engineering.
 
----
+🚀 Experienced in developing academic and real-world software projects.
 
-### 🌐 Frontend & Mobile
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=plastic&logo=html5&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=plastic&logo=angular&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=plastic&logo=flutter&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=plastic&logo=tailwind-css&logoColor=white)
+🌱 Continuously exploring new technologies and enhancing my technical skills.
 
----
+🎯 Aspiring to grow as a Software Engineer and contribute to innovative technology solutions.
 
-### ☁️ Backend, Cloud & DevOps
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=plastic&logo=node.js&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=plastic&logo=.net&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=plastic&logo=firebase)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=plastic&logo=google-cloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0DB7ED?style=plastic&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-2C5263?style=plastic&logo=jenkins&logoColor=white)
+🌐 Let's Connect
+<p align="left">
+  <a href="https://facebook.com/Tharushi%20Perera">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/tharushi-perera-231a74364/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:tharushi.perera2003@icloud.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
----
+💻 Technologies & Tools
+👩‍💻 Programming Languages
+<p>   <img src="https://skillicons.dev/icons?i=c,cs,java,python,js,php,dart,kotlin" /> </p>
+🎨 Frontend & Mobile Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,angular,flutter,tailwind" />
+</p>
+⚙️ Backend, Cloud & DevOps
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,dotnet,firebase,gcp,docker,jenkins" />
+</p>
+🗄️ Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,mssql" />
+</p>
+🛠️ Development Tools & Libraries
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,npm,pandas,vscode" />
+</p>
+🎨 Design & Creativity
+<p>
+  <img src="https://skillicons.dev/icons?i=photoshop,lightroom" />
+</p>
 
-### 🗄️ Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=plastic&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=plastic&logo=mongodb&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/MSSQL-CC2927?style=plastic&logo=microsoft-sql-server&logoColor=white)
+📊 GitHub Analytics
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=pereramtn&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="170" src="https://nirzak-streak-stats.vercel.app/?user=pereramtn&theme=tokyonight&hide_border=true" />
+</p>
 
----
+<p align="center">
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pereramtn&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-### 🛠️ Tools & Libraries
-![Git](https://img.shields.io/badge/Git-F05033?style=plastic&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-121011?style=plastic&logo=github&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-CB3837?style=plastic&logo=npm&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=plastic&logo=pandas&logoColor=white)
+🏆 GitHub Achievements
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=pereramtn&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" />
+</p>
 
----
+✨ Developer Quote
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</p>
 
-### 🎨 Design
-![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=plastic&logo=adobe-photoshop&logoColor=white)
-![Adobe Lightroom](https://img.shields.io/badge/Lightroom-31A8FF?style=plastic&logo=adobe-lightroom&logoColor=white)
+👀 Profile Visitors
+<p align="center">   <img src="https://komarev.com/ghpvc/?username=pereramtn&label=Profile%20Views&color=9D7BFF&style=for-the-badge" /> </p>
 
----
+<p align="center">   <i>💜 "Code. Create. Innovate. Repeat."</i>   <br/>   <b>Thanks for visiting my profile! Happy Coding! 🚀</b> </p>
 
-## 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=pereramtn&theme=radical)
-![](https://nirzak-streak-stats.vercel.app/?user=pereramtn&theme=radical)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=pereramtn&layout=compact&theme=radical)
-
----
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=pereramtn&theme=radical&margin-w=6)
-
----
-
-### ✍️ Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-
-## 👀 Profile Views
-[![](https://visitcount.itsvg.in/api?id=pereramtn&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Beautiful & professional GitHub profile -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
+</p>
